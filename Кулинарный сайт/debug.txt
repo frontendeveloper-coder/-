@@ -1,0 +1,127 @@
+Array
+(
+    [recipeId] => ?= $index ?
+    [liked] => 1
+)
+Array
+(
+    [recipeId] => ?= $index ?
+    [liked] => 1
+)
+Array
+(
+    [recipeId] => ?= $index ?
+    [liked] => 1
+)
+Array
+(
+    [recipeId] => ?= $index ?
+    [liked] => 1
+)
+Array
+(
+    [recipeId] => ?= $index ?
+    [liked] => 1
+)
+Array
+(
+    [recipeId] => ?= $index ?
+    [liked] => 1
+)
+Array
+(
+    [recipeId] => ?= $index ?
+    [liked] => 1
+)
+Array
+(
+    [recipeId] => ?= $index ?
+    [liked] => 
+)
+Array
+(
+    [recipeId] => ?= $index ?
+    [liked] => 
+)
+Array
+(
+    [recipeId] => ?= $index ?
+    [liked] => 1
+)
+Array
+(
+    [recipeId] => ?= $index ?
+    [liked] => 1
+)
+Array
+(
+    [recipeId] => <br />
+<b>Warning</b>:  Undefined variable $index in <b>C:\Users\ACER\Documents\01-CODE\01-webProjects\01-CollegeTasks\Задание по Графическому дизайну\Кулинарный сайт\cards-data.php</b> on line <b>65</b><br />
+
+    [liked] => 1
+)
+Array
+(
+    [recipeId] => <br />
+<b>Warning</b>:  Undefined variable $index in <b>C:\Users\ACER\Documents\01-CODE\01-webProjects\01-CollegeTasks\Задание по Графическому дизайну\Кулинарный сайт\cards-data.php</b> on line <b>65</b><br />
+
+    [liked] => 
+)
+Array
+(
+    [recipeId] => <br />
+<b>Warning</b>:  Undefined variable $index in <b>C:\Users\ACER\Documents\01-CODE\01-webProjects\01-CollegeTasks\Задание по Графическому дизайну\Кулинарный сайт\cards-data.php</b> on line <b>65</b><br />
+
+    [liked] => 1
+)
+Array
+(
+    [recipeId] => <br />
+<b>Warning</b>:  Undefined variable $index in <b>C:\Users\ACER\Documents\01-CODE\01-webProjects\01-CollegeTasks\Задание по Графическому дизайну\Кулинарный сайт\cards-data.php</b> on line <b>65</b><br />
+
+    [liked] => 
+)
+Array
+(
+    [recipeId] => <br />
+<b>Warning</b>:  Undefined variable $index in <b>C:\Users\ACER\Documents\01-CODE\01-webProjects\01-CollegeTasks\Задание по Графическому дизайну\Кулинарный сайт\cards-data.php</b> on line <b>65</b><br />
+
+    [liked] => 1
+)
+Array
+(
+    [recipeId] => <br />
+<b>Warning</b>:  Undefined variable $index in <b>C:\Users\ACER\Documents\01-CODE\01-webProjects\01-CollegeTasks\Задание по Графическому дизайну\Кулинарный сайт\cards-data.php</b> on line <b>65</b><br />
+
+    [liked] => 
+)
+Array
+(
+    [recipeId] => 0
+    [liked] => 1
+)
+Array
+(
+    [recipeId] => 1
+    [liked] => 1
+)
+Array
+(
+    [recipeId] => 5
+    [liked] => 1
+)
+Array
+(
+    [recipeId] => 1
+    [liked] => 
+)
+Array
+(
+    [recipeId] => 0
+    [liked] => 
+)
+Array
+(
+    [recipeId] => 1
+    [liked] => 1
+)
